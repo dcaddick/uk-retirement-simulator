@@ -4,6 +4,32 @@ Version numbering is independent of the release label. The project is Alpha and
 stays Alpha until that is changed deliberately; reaching a particular version
 number does not imply Beta.
 
+## Alpha 0.9.1 - 2026-11-02
+
+Documentation and copy pass, per #27, drawing on lessons from the Australian
+sibling's README and in-page copy. No schema, engine or test changes.
+
+Changed:
+
+- Rewrote `README.md` with a "What it helps you work out" outcomes list, a
+  "Getting started" checklist of figures to have ready, and a "Reading your
+  results" section explaining Essential, Preferred, shortfall and today's
+  money versus nominal pounds, none of which were explained anywhere before.
+  Added a "For developers and reviewers" section pointing at the methodology,
+  testing and design documents and the changelog.
+- Added a sentence to the Household panel's existing hint text explaining
+  Essential versus Preferred spending and how a shortfall is reported, so the
+  distinction is visible in the page itself and not only in the README.
+
+Deliberately not ported from the Australian sibling: its header "Get the
+latest version" link and inline links to official sources. Per the standing
+decision in #23, `tests/uk-retirement-simulator.test.mjs` asserts the page
+contains no `http://`/`https://` and no `fetch`/`XMLHttpRequest`/`WebSocket`,
+so any such link would break this project's "the downloaded file makes no
+network requests" guarantee.
+
+Filed [#27](https://github.com/dcaddick/uk-retirement-simulator/issues/27)
+
 ## Alpha 0.9.0 - 2026-08-06
 
 Adds Other income, per #13. Scoped down from #13's original ask: this covers

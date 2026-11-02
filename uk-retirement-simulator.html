@@ -193,7 +193,7 @@
   <div class="top-notice">Local, reproducible UK retirement planning. Estimate only; not financial, tax or pension advice.</div>
   <header>
     <div class="header-row">
-      <div><h1 id="page-title">UK Retirement Simulator <span class="muted">Alpha 0.9.0</span></h1><p>A transparent two-person household projection. Working estimate, not financial advice.</p></div>
+      <div><h1 id="page-title">UK Retirement Simulator <span class="muted">Alpha 0.9.1</span></h1><p>A transparent two-person household projection. Working estimate, not financial advice.</p></div>
       <nav class="header-actions" aria-label="Scenario actions">
         <button type="button" id="new-scenario-header">New</button>
         <button type="button" id="save-scenario-header">Save locally</button>
@@ -292,7 +292,7 @@
       </details>
 
       <details class="panel group"><summary><h2>Household</h2></summary>
-        <p class="panel-hint">Spending targets shared by the household, rather than any one person.</p>
+        <p class="panel-hint">Spending targets shared by the household, rather than any one person. Essential is the minimum annual budget; Preferred is the higher amount the household would like to spend. The projection funds Preferred first and reports a shortfall only if Essential itself cannot be met.</p>
         <div class="form-grid">
         <label>Essential spending (£/year) <input type="number" min="0" step="100" data-field="household.essentialAnnual" value="30000"><span class="error" data-error-for="household.essentialAnnual"></span></label>
         <label>Preferred spending (£/year) <input type="number" min="0" step="100" data-field="household.preferredAnnual" value="36000"><span class="error" data-error-for="household.preferredAnnual"></span></label>

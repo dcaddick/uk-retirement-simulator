@@ -2,7 +2,7 @@
 
 An early-stage, transparent retirement-income modelling tool for approaching-retirement UK couples.
 
-**Release status: Alpha 0.9.0.** The simulator is an estimate-only work in
+**Release status: Alpha 0.9.1.** The simulator is an estimate-only work in
 progress, not financial, tax, legal or pension advice.
 
 The version shown in the page header matches `CHANGELOG.md`. Quote it when
@@ -20,6 +20,31 @@ withdrawals, other recurring income (a defined benefit pension, an annuity,
 rental income and similar), savings and cash in a deterministic annual
 projection. Read the [model methodology](docs/MODEL-METHODOLOGY.md) for the
 annual calculation sequence, assumptions and deliberate exclusions.
+
+## What it helps you work out
+
+- Roughly how long will our private pension, savings and cash last at the
+  spending we want?
+- When does each of us reach State Pension age, and what happens to the
+  numbers either side of that?
+- What happens if one of us plans to retire before the other?
+- How does a planned one-off cost, like a car or a holiday, affect the rest
+  of the projection?
+- What does the same plan look like in today's money versus the actual
+  future amounts?
+
+## Getting started
+
+Have these ready: each person's current age and planned retirement age, the
+private pension balance and annual contribution for each person, savings and
+cash balances, each person's State Pension amount and start age, and roughly
+what the household would like to spend each year.
+
+Open the simulator and fill in the **People**, **Returns and inflation** and
+**Household** sections in the input panel on the left. It starts with a
+fictional example scenario already filled in, so you can see how it works
+before typing anything of your own. The chart and table on the right update
+as you go.
 
 ## Open the simulator
 
@@ -70,6 +95,32 @@ compare a scenario with and without it.
 Results are estimate-only outputs from the entered assumptions. This is not
 financial, tax, legal or pension advice, and it does not model UK tax, National
 Insurance, benefits, annuities, defined-benefit pensions, external investments,
-law-specific limits, stochastic returns, mortality or survivor behaviour.
+law-specific limits, stochastic returns, mortality or survivor behaviour. The
+[model methodology](docs/MODEL-METHODOLOGY.md) lists every deliberate
+exclusion in full.
 
-The approved starting design is in [docs/superpowers/specs/2026-08-04-uk-retirement-mvp-design.md](docs/superpowers/specs/2026-08-04-uk-retirement-mvp-design.md).
+## Reading your results
+
+- **Essential spending** is the household's minimum annual budget. **Preferred
+  spending** is the higher amount the household would like to spend. Both are
+  entered in today's money and increase with the configured inflation rate.
+- The projection funds Preferred spending first from salary, State Pension and
+  other income, then draws on private pension, savings and cash in the chosen
+  order. A **shortfall** is reported for the first year even Essential
+  spending cannot be fully funded from the available sources.
+- **Today's money** shows every year's figures in current spending power, so
+  an amount 20 years out is easy to compare with today's budget. Switch to
+  **nominal pounds** to see the actual future amount before that adjustment.
+- The annual table is the full audit trail: it shows exactly where each
+  year's spending came from and what happened to every balance.
+
+## For developers and reviewers
+
+No build step or dependencies are required. [docs/MODEL-METHODOLOGY.md](docs/MODEL-METHODOLOGY.md)
+sets out the calculation sequence and deliberate exclusions, [docs/TESTING.md](docs/TESTING.md)
+covers the automated and manual verification checklist, and [CHANGELOG.md](CHANGELOG.md)
+records every release. The approved starting design is in
+[docs/superpowers/specs/2026-08-04-uk-retirement-mvp-design.md](docs/superpowers/specs/2026-08-04-uk-retirement-mvp-design.md).
+
+Issues and feedback are welcome, though there are no guarantees of support or
+maintenance at this Alpha stage.
