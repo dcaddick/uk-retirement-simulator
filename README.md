@@ -2,7 +2,7 @@
 
 An early-stage, transparent retirement-income modelling tool for approaching-retirement UK couples.
 
-**Release status: Alpha 0.9.1.** The simulator is an estimate-only work in
+**Release status: Alpha 0.9.2.** The simulator is an estimate-only work in
 progress, not financial, tax, legal or pension advice.
 
 The version shown in the page header matches `CHANGELOG.md`. Quote it when
@@ -124,3 +124,8 @@ records every release. The approved starting design is in
 
 Issues and feedback are welcome, though there are no guarantees of support or
 maintenance at this Alpha stage.
+
+## Licence
+
+Licensed under the [Apache License 2.0](LICENSE). The software is provided on
+an "AS IS" basis, without warranties or conditions of any kind.

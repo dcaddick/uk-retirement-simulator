@@ -4,6 +4,21 @@ Version numbering is independent of the release label. The project is Alpha and
 stays Alpha until that is changed deliberately; reaching a particular version
 number does not imply Beta.
 
+## Alpha 0.9.2 - 2026-11-02
+
+Adds a LICENSE file, per #38. The repo previously had no licence, which
+defaults to all-rights-reserved. Matches the Australian sibling's choice.
+
+Added:
+
+- `LICENSE`: the Apache License 2.0, copyright 2026 David Caddick, identical
+  text to the AU sibling's licence.
+- A "Licence" section in `README.md` linking it.
+
+No schema, engine or test changes.
+
+Filed [#38](https://github.com/dcaddick/uk-retirement-simulator/issues/38)
+
 ## Alpha 0.9.1 - 2026-11-02
 
 Documentation and copy pass, per #27, drawing on lessons from the Australian
